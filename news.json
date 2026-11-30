@@ -1,5 +1,5 @@
 {
- "stand": "29.11.2026, 07:42 Uhr",
+ "stand": "30.11.2026, 07:44 Uhr",
  "themen": [
   {
    "id": "emsvechte",
@@ -144,25 +144,25 @@
  },
  "vorschlaege": [
   {
-   "id": "zoo",
-   "name": "Zoo-News Nordhorn & Osnabrück",
-   "emoji": "🦒",
-   "rss": "https://www.bing.com/news/search?q=Tierpark%20Nordhorn%20OR%20%22Zoo%20Osnabr%C3%BCck%22%20-Sport%20-Fu%C3%9Fball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
-   "grund": "Ihr mögt beide Zoos – hier kommen Neuigkeiten aus den Tierparks in der Nähe."
+   "id": "technikwelt",
+   "name": "Technikmuseen & Erlebniswelten",
+   "emoji": "⚙️",
+   "rss": "https://www.bing.com/news/search?q=Technikmuseum%20OR%20Erlebniswelt%20OR%20%22Klimahaus%20Bremerhaven%22%20-Sport%20-Fu%C3%9Fball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
+   "grund": "Für Michaels Technik-Interesse und eure Ausflüge in Erlebniswelten wie das Klimahaus."
   },
   {
-   "id": "freilicht",
-   "name": "Freilichtmuseen & Alltagsgeschichte",
-   "emoji": "🏡",
-   "rss": "https://www.bing.com/news/search?q=Freilichtmuseum%20OR%20Museumsdorf%20Cloppenburg%20OR%20Alltagsgeschichte%20-Sport%20-Fu%C3%9Fball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
-   "grund": "Passt zu Petras Interesse daran, wie Menschen früher lebten – mit Ausflugsideen."
+   "id": "ladeparks",
+   "name": "Schnellladeparks & Ladenetz",
+   "emoji": "🔌",
+   "rss": "https://www.bing.com/news/search?q=Schnellladepark%20OR%20HPC-Ladepark%20OR%20Ladepark%20er%C3%B6ffnet%20-Sport%20-Fu%C3%9Fball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
+   "grund": "Neue große Ladeparks für eure E-Auto-Fahrten zu Konzerten – passt zu deinen 👍 bei electrive."
   },
   {
-   "id": "bahn",
-   "name": "Bahn & Reisen",
-   "emoji": "🚆",
-   "rss": "https://www.bing.com/news/search?q=Deutsche%20Bahn%20Fahrplan%20ICE%20Niedersachsen%20-Sport%20-Fu%C3%9Fball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
-   "grund": "Für eure vielen Zugreisen zu Konzerten: Fahrplanänderungen, Baustellen und Neuigkeiten."
+   "id": "weihnachtsmarkt",
+   "name": "Weihnachtsmärkte Emsland & Grafschaft",
+   "emoji": "🎄",
+   "rss": "https://www.bing.com/news/search?q=Weihnachtsmarkt%20Nordhorn%20OR%20Lingen%20OR%20Emsland%20OR%20%22Grafschaft%20Bentheim%22%20-Sport%20-Fu%C3%9Fball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
+   "grund": "Für die Adventszeit: Termine und Neuigkeiten von Weihnachtsmärkten in der Nähe."
   }
  ]
 }
