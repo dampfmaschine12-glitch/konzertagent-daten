@@ -1,5 +1,5 @@
 {
- "stand": "06.12.2026, 07:43 Uhr",
+ "stand": "07.12.2026, 07:43 Uhr",
  "themen": [
   {
    "id": "emsvechte",
@@ -62,10 +62,10 @@
    "wichtig": true,
    "titel": "Neue Termine: Heinz Rudolf Kunze in Bremen, Grönemeyer-Vorverkauf läuft",
    "text": "Neu im Konzertagent: Heinz Rudolf Kunze am Sa 31.07.2027 auf der Seebühne Bremen; für Grönemeyer in Lingen läuft der Vorverkauf.",
-   "zusammenfassung": "Aus deinem Konzertagent:\n• NEU: Heinz Rudolf Kunze & Verstärkung – Sa 31.07.2027, 20 Uhr, Seebühne Bremen (~137 km)\n• NEU: Dieter Nuhr – Sa 16.12.2028, Stadthalle Hagen (~122 km, noch unbestätigt)\n• Herbert Grönemeyer Open Air – Do 15.06.2028, EmslandArena Lingen: Vorverkauf läuft seit 05.12.\n• TV: Fr 25.12.2026, 20:15 Uhr – Kerstin Ott in „Die Helene Fischer-Show“ (ZDF/Joyn)\n• Silvester-Schlagerbooom (31.12.): bisher keiner deiner Künstler dabei",
+   "zusammenfassung": "Aus deinem Konzertagent:\n• NEU: Heinz Rudolf Kunze & Verstärkung – Sa 31.07.2027, 20 Uhr, Seebühne Bremen (~137 km)\n• NEU: Dieter Nuhr – Sa 16.12.2028, Stadthalle Hagen (~122 km, noch unbestätigt)\n• Herbert Grönemeyer Open Air – Do 15.06.2028, EmslandArena Lingen: Vorverkauf läuft seit 05.12.\n• TV: Fr 25.12.2026, 20:15 Uhr – Kerstin Ott in „Die Helene Fischer-Show“ (ZDF/Joyn)\n• TV: Sa 12.12.2026 – Wiederholung „Adventsfest der 100.000 Lichter“ (Gäste dort nicht genannt)\n• Silvester-Schlagerbooom (31.12.): bisher keiner deiner Künstler dabei",
    "quelle": "Konzertagent",
    "link": "https://www.emslandarena.de",
-   "datum": "06.12.2026"
+   "datum": "07.12.2026"
   },
   {
    "thema": "capitol",
@@ -145,25 +145,25 @@
  },
  "vorschlaege": [
   {
-   "id": "technikwelt",
-   "name": "Technikmuseen & Erlebniswelten",
-   "emoji": "⚙️",
-   "rss": "https://www.bing.com/news/search?q=Technikmuseum%20OR%20Erlebniswelt%20OR%20%22Klimahaus%20Bremerhaven%22%20-Sport%20-Fu%C3%9Fball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
-   "grund": "Für Michaels Technik-Interesse und eure Ausflüge in Erlebniswelten wie das Klimahaus."
+   "id": "schlager",
+   "name": "Schlager-News",
+   "emoji": "🎶",
+   "rss": "https://www.bing.com/news/search?q=Schlager%20Tour%202027%20OR%20%22neues%20Album%22%20Schlager%20-Sport%20-Fu%C3%9Fball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
+   "grund": "Neuigkeiten aus der Schlagerwelt, passend zu deinen vielen Konzerten."
   },
   {
-   "id": "ladeparks",
-   "name": "Schnellladeparks & Ladenetz",
-   "emoji": "🔌",
-   "rss": "https://www.bing.com/news/search?q=Schnellladepark%20OR%20HPC-Ladepark%20OR%20Ladepark%20er%C3%B6ffnet%20-Sport%20-Fu%C3%9Fball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
-   "grund": "Neue große Ladeparks für eure E-Auto-Fahrten zu Konzerten – passt zu deinen 👍 bei electrive."
+   "id": "meyerwerft",
+   "name": "Meyer Werft Papenburg",
+   "emoji": "🚢",
+   "rss": "https://www.bing.com/news/search?q=%22Meyer%20Werft%22%20Papenburg%20-Sport%20-Fu%C3%9Fball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
+   "grund": "Technik aus der Region: neue Schiffe, Ausdockungen und Emsüberführungen."
   },
   {
-   "id": "weihnachtsmarkt",
-   "name": "Weihnachtsmärkte Emsland & Grafschaft",
-   "emoji": "🎄",
-   "rss": "https://www.bing.com/news/search?q=Weihnachtsmarkt%20Nordhorn%20OR%20Lingen%20OR%20Emsland%20OR%20%22Grafschaft%20Bentheim%22%20-Sport%20-Fu%C3%9Fball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
-   "grund": "Für die Adventszeit: Termine und Neuigkeiten von Weihnachtsmärkten in der Nähe."
+   "id": "museumsdorf",
+   "name": "Museumsdörfer & Heimatmuseen",
+   "emoji": "🏚️",
+   "rss": "https://www.bing.com/news/search?q=%22Museumsdorf%20Cloppenburg%22%20OR%20Heimatmuseum%20Emsland%20OR%20%22Grafschaft%20Bentheim%22%20Museum%20-Sport%20-Fu%C3%9Fball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
+   "grund": "Für Petras Interesse an Alltagsgeschichte: Veranstaltungen und Neues aus Museumsdörfern in der Nähe."
   }
  ]
 }
