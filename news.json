@@ -1,169 +1,169 @@
 {
- "stand": "11.12.2026, 07:43 Uhr",
- "themen": [
-  {
-   "id": "emsvechte",
-   "titel": "Ems-Vechte & Region",
-   "emoji": "📻",
-   "farbe": "#29B6F6"
+  "stand": "12.12.2026, 07:41 Uhr",
+  "themen": [
+    {
+      "id": "emsvechte",
+      "titel": "Ems-Vechte & Region",
+      "emoji": "📻",
+      "farbe": "#29B6F6"
+    },
+    {
+      "id": "zukunft",
+      "titel": "Zukunftsforscher",
+      "emoji": "🔮",
+      "farbe": "#AA00FF"
+    },
+    {
+      "id": "eauto",
+      "titel": "E-Autos",
+      "emoji": "⚡",
+      "farbe": "#00BFA5"
+    },
+    {
+      "id": "bild",
+      "titel": "BILD-Schlagzeilen",
+      "emoji": "🗞️",
+      "farbe": "#E53935"
+    },
+    {
+      "id": "wirtschaft",
+      "titel": "Wirtschaft",
+      "emoji": "📈",
+      "farbe": "#2979FF"
+    },
+    {
+      "id": "lustig",
+      "titel": "Lustiges",
+      "emoji": "😂",
+      "farbe": "#FFB300"
+    },
+    {
+      "id": "gut",
+      "titel": "Gute Nachrichten",
+      "emoji": "🌱",
+      "farbe": "#43A047"
+    },
+    {
+      "id": "kuenstler",
+      "titel": "Deine Künstler",
+      "emoji": "🎤",
+      "farbe": "#E91E63"
+    },
+    {
+      "id": "capitol",
+      "titel": "Capitol Nordhorn",
+      "emoji": "🎭",
+      "farbe": "#FF5252"
+    }
+  ],
+  "artikel": [
+    {
+      "thema": "kuenstler",
+      "wichtig": true,
+      "titel": "Neu: Dick Braves Weihnachtstour 2027 bei dir in der Nähe",
+      "text": "Dick Brave spielt 2027 Weihnachtskonzerte in Bielefeld (29.11.), Bremen (08.12.), Düsseldorf (10.12.) und Dortmund (12.12.).",
+      "zusammenfassung": "Aus deinem Konzertagent:\n• NEU: Dick Brave – „Comin' Home For Christmas“ 2027: Mo 29.11. Bielefeld Stadthalle, Mi 08.12. Bremen Metropol, Fr 10.12. Düsseldorf Mitsubishi Electric Halle, So 12.12. Dortmund Westfalenhalle\n• Herbert Grönemeyer Open Air – Do 15.06.2028, EmslandArena Lingen: Vorverkauf läuft\n• Heinz Rudolf Kunze – Sa 31.07.2027, Seebühne Bremen\n• TV HEUTE: Sa 12.12.2026 – Wiederholung „Adventsfest der 100.000 Lichter“\n• NEU TV: Do 31.12.2026, 20:15 Uhr – Kerstin Ott beim Silvester-Schlagerbooom (Das Erste/Joyn), Duett mit Maite Kelly\n• TV: Fr 25.12.2026, 20:15 Uhr – Kerstin Ott in „Die Helene Fischer-Show“ (ZDF/Joyn)",
+      "quelle": "Konzertagent",
+      "link": "https://www.concertvisions.net/dick-brave-weihanchtstour-tour-2027/",
+      "datum": "12.12.2026"
+    },
+    {
+      "thema": "capitol",
+      "wichtig": false,
+      "titel": "Capitol Nordhorn: Die nächsten Veranstaltungen",
+      "text": "Als Nächstes die Chris Kramer Christmas Band (17.12.), 2027 u. a. Kom(m)ödchen, Laith Al-Deen und TOKUNBO.",
+      "zusammenfassung": "Die nächsten Termine im Capitol Nordhorn:\n• Do 17.12.2026 – Chris Kramer Christmas Band\n• Sa 23.01.2027 – Songs and Stories\n• Fr 19.02.2027 – Ray Collins' Hot-Club\n• Sa 20.02.2027 – Reinhold Beckmann Trio – „Komm nach Haus“\n• Sa 27.02.2027 – Kom(m)ödchen – „Don't Look Back“ (Kabarett)\n• Sa 13.03.2027 – Anne Haigis\n• Mo 15.03.2027 – Laith Al-Deen\n• Fr 09.04.2027 – Schlagerparty mit DJ Bonzay & Annemarie Eilfeld\n• So 18.04.2027 – TOKUNBO – „Lost & Found“\n• Do 22.04.2027 – Pe Werner\nUhrzeiten und Tickets bitte vor dem Kauf prüfen.",
+      "quelle": "regioactive.de",
+      "link": "https://www.regioactive.de/clubs-locations/21799/nordhorn",
+      "datum": "06.12.2026"
+    }
+  ],
+  "version": 2,
+  "feeds": [
+    {
+      "thema": "emsvechte",
+      "quelle": "Bing News",
+      "url": "https://www.bing.com/news/search?q=Lingen%20OR%20Nordhorn%20OR%20Emsland%20OR%20%22Grafschaft%20Bentheim%22%20-Sport%20-Fu%C3%9Fball%20-Bundesliga%20-Handball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
+      "max": 8
+    },
+    {
+      "thema": "zukunft",
+      "quelle": "Bing News",
+      "url": "https://www.bing.com/news/search?q=Zukunftsforscher%20OR%20Zukunftsforschung%20OR%20Trendforscher&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
+      "max": 6
+    },
+    {
+      "thema": "eauto",
+      "quelle": "electrive",
+      "url": "https://www.electrive.net/feed/",
+      "max": 5
+    },
+    {
+      "thema": "eauto",
+      "quelle": "Bing News",
+      "url": "https://www.bing.com/news/search?q=Elektroauto%20-Sport%20-Fu%C3%9Fball%20-Bundesliga%20-Handball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
+      "max": 6
+    },
+    {
+      "thema": "bild",
+      "quelle": "BILD",
+      "url": "https://www.bild.de/rss-feeds/rss-16725492,feed=alles.bild.html",
+      "max": 10
+    },
+    {
+      "thema": "bild",
+      "quelle": "BILD",
+      "url": "https://www.bing.com/news/search?q=site%3Abild.de%20-Sport%20-Fu%C3%9Fball%20-Bundesliga%20-Handball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
+      "max": 6
+    },
+    {
+      "thema": "wirtschaft",
+      "quelle": "Bing News",
+      "url": "https://www.bing.com/news/search?q=BioNTech%20OR%20%22CTS%20Eventim%22%20OR%20Fanuc%20OR%20Robotik%20OR%20%22Amazon%20Aktie%22&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
+      "max": 8
+    },
+    {
+      "thema": "lustig",
+      "quelle": "Bing News",
+      "url": "https://www.bing.com/news/search?q=kurios%20OR%20skurril%20-Sport%20-Fu%C3%9Fball%20-Bundesliga%20-Handball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
+      "max": 6
+    },
+    {
+      "thema": "gut",
+      "quelle": "Bing News",
+      "url": "https://www.bing.com/news/search?q=%22gute%20Nachricht%22%20OR%20Durchbruch%20Medizin%20OR%20Artenschutz%20Erfolg%20-Sport%20-Fu%C3%9Fball%20-Bundesliga%20-Handball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
+      "max": 6
+    }
+  ],
+  "angebot": {
+    "rubrik": "LEGO City – Angebot des Tages",
+    "titel": "LEGO City Adventskalender 2026 (60510)",
+    "preis": "19,99 €",
+    "statt": "20,99 €",
+    "link": "https://www.monsterdealz.de/hobby-freizeit/spielwaren/lego-city-adventskalender-2026-60510/1615837",
+    "hinweis": "Gefunden bei monsterdealz, Stand 01.12.2026 – Preis kann sich ändern"
   },
-  {
-   "id": "zukunft",
-   "titel": "Zukunftsforscher",
-   "emoji": "🔮",
-   "farbe": "#AA00FF"
-  },
-  {
-   "id": "eauto",
-   "titel": "E-Autos",
-   "emoji": "⚡",
-   "farbe": "#00BFA5"
-  },
-  {
-   "id": "bild",
-   "titel": "BILD-Schlagzeilen",
-   "emoji": "🗞️",
-   "farbe": "#E53935"
-  },
-  {
-   "id": "wirtschaft",
-   "titel": "Wirtschaft",
-   "emoji": "📈",
-   "farbe": "#2979FF"
-  },
-  {
-   "id": "lustig",
-   "titel": "Lustiges",
-   "emoji": "😂",
-   "farbe": "#FFB300"
-  },
-  {
-   "id": "gut",
-   "titel": "Gute Nachrichten",
-   "emoji": "🌱",
-   "farbe": "#43A047"
-  },
-  {
-   "id": "kuenstler",
-   "titel": "Deine Künstler",
-   "emoji": "🎤",
-   "farbe": "#E91E63"
-  },
-  {
-   "id": "capitol",
-   "titel": "Capitol Nordhorn",
-   "emoji": "🎭",
-   "farbe": "#FF5252"
-  }
- ],
- "artikel": [
-  {
-   "thema": "kuenstler",
-   "wichtig": true,
-   "titel": "Neu: Dick Braves Weihnachtstour 2027 bei dir in der Nähe",
-   "text": "Dick Brave spielt 2027 Weihnachtskonzerte in Bielefeld (29.11.), Bremen (08.12.), Düsseldorf (10.12.) und Dortmund (12.12.).",
-   "zusammenfassung": "Aus deinem Konzertagent:\n• NEU: Dick Brave – „Comin' Home For Christmas“ 2027: Mo 29.11. Bielefeld Stadthalle, Mi 08.12. Bremen Metropol, Fr 10.12. Düsseldorf Mitsubishi Electric Halle, So 12.12. Dortmund Westfalenhalle\n• Herbert Grönemeyer Open Air – Do 15.06.2028, EmslandArena Lingen: Vorverkauf läuft\n• Heinz Rudolf Kunze – Sa 31.07.2027, Seebühne Bremen\n• TV: Sa 12.12.2026 – Wiederholung „Adventsfest der 100.000 Lichter“\n• NEU TV: Do 31.12.2026, 20:15 Uhr – Kerstin Ott beim Silvester-Schlagerbooom (Das Erste/Joyn), Duett mit Maite Kelly\n• TV: Fr 25.12.2026, 20:15 Uhr – Kerstin Ott in „Die Helene Fischer-Show“ (ZDF/Joyn)",
-   "quelle": "Konzertagent",
-   "link": "https://www.concertvisions.net/dick-brave-weihanchtstour-tour-2027/",
-   "datum": "11.12.2026"
-  },
-  {
-   "thema": "capitol",
-   "wichtig": false,
-   "titel": "Capitol Nordhorn: Die nächsten Veranstaltungen",
-   "text": "Als Nächstes die Chris Kramer Christmas Band (17.12.), 2027 u. a. Kom(m)ödchen, Laith Al-Deen und TOKUNBO.",
-   "zusammenfassung": "Die nächsten Termine im Capitol Nordhorn:\n• Do 17.12.2026 – Chris Kramer Christmas Band\n• Sa 23.01.2027 – Songs and Stories\n• Fr 19.02.2027 – Ray Collins' Hot-Club\n• Sa 20.02.2027 – Reinhold Beckmann Trio – „Komm nach Haus“\n• Sa 27.02.2027 – Kom(m)ödchen – „Don't Look Back“ (Kabarett)\n• Sa 13.03.2027 – Anne Haigis\n• Mo 15.03.2027 – Laith Al-Deen\n• Fr 09.04.2027 – Schlagerparty mit DJ Bonzay & Annemarie Eilfeld\n• So 18.04.2027 – TOKUNBO – „Lost & Found“\n• Do 22.04.2027 – Pe Werner\nUhrzeiten und Tickets bitte vor dem Kauf prüfen.",
-   "quelle": "regioactive.de",
-   "link": "https://www.regioactive.de/clubs-locations/21799/nordhorn",
-   "datum": "06.12.2026"
-  }
- ],
- "version": 2,
- "feeds": [
-  {
-   "thema": "emsvechte",
-   "quelle": "Bing News",
-   "url": "https://www.bing.com/news/search?q=Lingen%20OR%20Nordhorn%20OR%20Emsland%20OR%20%22Grafschaft%20Bentheim%22%20-Sport%20-Fu%C3%9Fball%20-Bundesliga%20-Handball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
-   "max": 8
-  },
-  {
-   "thema": "zukunft",
-   "quelle": "Bing News",
-   "url": "https://www.bing.com/news/search?q=Zukunftsforscher%20OR%20Zukunftsforschung%20OR%20Trendforscher&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
-   "max": 6
-  },
-  {
-   "thema": "eauto",
-   "quelle": "electrive",
-   "url": "https://www.electrive.net/feed/",
-   "max": 5
-  },
-  {
-   "thema": "eauto",
-   "quelle": "Bing News",
-   "url": "https://www.bing.com/news/search?q=Elektroauto%20-Sport%20-Fu%C3%9Fball%20-Bundesliga%20-Handball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
-   "max": 6
-  },
-  {
-   "thema": "bild",
-   "quelle": "BILD",
-   "url": "https://www.bild.de/rss-feeds/rss-16725492,feed=alles.bild.html",
-   "max": 10
-  },
-  {
-   "thema": "bild",
-   "quelle": "BILD",
-   "url": "https://www.bing.com/news/search?q=site%3Abild.de%20-Sport%20-Fu%C3%9Fball%20-Bundesliga%20-Handball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
-   "max": 6
-  },
-  {
-   "thema": "wirtschaft",
-   "quelle": "Bing News",
-   "url": "https://www.bing.com/news/search?q=BioNTech%20OR%20%22CTS%20Eventim%22%20OR%20Fanuc%20OR%20Robotik%20OR%20%22Amazon%20Aktie%22&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
-   "max": 8
-  },
-  {
-   "thema": "lustig",
-   "quelle": "Bing News",
-   "url": "https://www.bing.com/news/search?q=kurios%20OR%20skurril%20-Sport%20-Fu%C3%9Fball%20-Bundesliga%20-Handball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
-   "max": 6
-  },
-  {
-   "thema": "gut",
-   "quelle": "Bing News",
-   "url": "https://www.bing.com/news/search?q=%22gute%20Nachricht%22%20OR%20Durchbruch%20Medizin%20OR%20Artenschutz%20Erfolg%20-Sport%20-Fu%C3%9Fball%20-Bundesliga%20-Handball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
-   "max": 6
-  }
- ],
- "angebot": {
-  "rubrik": "LEGO City – Angebot des Tages",
-  "titel": "LEGO City Adventskalender 2026 (60510)",
-  "preis": "19,99 €",
-  "statt": "20,99 €",
-  "link": "https://www.monsterdealz.de/hobby-freizeit/spielwaren/lego-city-adventskalender-2026-60510/1615837",
-  "hinweis": "Gefunden bei monsterdealz, Stand 01.12.2026 – Preis kann sich ändern"
- },
- "vorschlaege": [
-  {
-   "id": "schlager",
-   "name": "Schlager-News",
-   "emoji": "🎶",
-   "rss": "https://www.bing.com/news/search?q=Schlager%20Tour%202027%20OR%20%22neues%20Album%22%20Schlager%20-Sport%20-Fu%C3%9Fball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
-   "grund": "Neuigkeiten aus der Schlagerwelt, passend zu deinen vielen Konzerten."
-  },
-  {
-   "id": "meyerwerft",
-   "name": "Meyer Werft Papenburg",
-   "emoji": "🚢",
-   "rss": "https://www.bing.com/news/search?q=%22Meyer%20Werft%22%20Papenburg%20-Sport%20-Fu%C3%9Fball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
-   "grund": "Technik aus der Region: neue Schiffe, Ausdockungen und Emsüberführungen."
-  },
-  {
-   "id": "museumsdorf",
-   "name": "Museumsdörfer & Heimatmuseen",
-   "emoji": "🏚️",
-   "rss": "https://www.bing.com/news/search?q=%22Museumsdorf%20Cloppenburg%22%20OR%20Heimatmuseum%20Emsland%20OR%20%22Grafschaft%20Bentheim%22%20Museum%20-Sport%20-Fu%C3%9Fball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
-   "grund": "Für Petras Interesse an Alltagsgeschichte: Veranstaltungen und Neues aus Museumsdörfern in der Nähe."
-  }
- ]
+  "vorschlaege": [
+    {
+      "id": "schlager",
+      "name": "Schlager-News",
+      "emoji": "🎶",
+      "rss": "https://www.bing.com/news/search?q=Schlager%20Tour%202027%20OR%20%22neues%20Album%22%20Schlager%20-Sport%20-Fu%C3%9Fball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
+      "grund": "Neuigkeiten aus der Schlagerwelt, passend zu deinen vielen Konzerten."
+    },
+    {
+      "id": "meyerwerft",
+      "name": "Meyer Werft Papenburg",
+      "emoji": "🚢",
+      "rss": "https://www.bing.com/news/search?q=%22Meyer%20Werft%22%20Papenburg%20-Sport%20-Fu%C3%9Fball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
+      "grund": "Technik aus der Region: neue Schiffe, Ausdockungen und Emsüberführungen."
+    },
+    {
+      "id": "museumsdorf",
+      "name": "Museumsdörfer & Heimatmuseen",
+      "emoji": "🏚️",
+      "rss": "https://www.bing.com/news/search?q=%22Museumsdorf%20Cloppenburg%22%20OR%20Heimatmuseum%20Emsland%20OR%20%22Grafschaft%20Bentheim%22%20Museum%20-Sport%20-Fu%C3%9Fball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
+      "grund": "Für Petras Interesse an Alltagsgeschichte: Veranstaltungen und Neues aus Museumsdörfern in der Nähe."
+    }
+  ]
 }
