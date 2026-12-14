@@ -1,5 +1,5 @@
 {
-  "stand": "13.12.2026, 07:41 Uhr",
+  "stand": "14.12.2026, 07:42 Uhr",
   "themen": [
     {
       "id": "emsvechte",
@@ -65,7 +65,7 @@
       "zusammenfassung": "Aus deinem Konzertagent:\n• NEU: Dick Brave – „Comin' Home For Christmas“ 2027: Mo 29.11. Bielefeld Stadthalle, Mi 08.12. Bremen Metropol, Fr 10.12. Düsseldorf Mitsubishi Electric Halle, So 12.12. Dortmund Westfalenhalle\n• NEU EmslandArena Lingen: „Nights on Broadway“ – Bee-Gees-Tribute, Mi 27.10.2027, 20 Uhr (Tickets bei Eventim)\n• Herbert Grönemeyer Open Air – Do 15.06.2028, EmslandArena Lingen: Vorverkauf läuft\n• Heinz Rudolf Kunze – Sa 31.07.2027, Seebühne Bremen\n• NEU TV: Do 31.12.2026, 20:15 Uhr – Kerstin Ott beim Silvester-Schlagerbooom (Das Erste/Joyn), Duett mit Maite Kelly\n• TV: Fr 25.12.2026, 20:15 Uhr – Kerstin Ott in „Die Helene Fischer-Show“ (ZDF/Joyn)",
       "quelle": "Konzertagent",
       "link": "https://www.concertvisions.net/dick-brave-weihanchtstour-tour-2027/",
-      "datum": "13.12.2026"
+      "datum": "14.12.2026"
     },
     {
       "thema": "capitol",
@@ -145,25 +145,25 @@
   },
   "vorschlaege": [
     {
-      "id": "schlager",
-      "name": "Schlager-News",
-      "emoji": "🎶",
-      "rss": "https://www.bing.com/news/search?q=Schlager%20Tour%202027%20OR%20%22neues%20Album%22%20Schlager%20-Sport%20-Fu%C3%9Fball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
-      "grund": "Neuigkeiten aus der Schlagerwelt, passend zu deinen vielen Konzerten."
+      "id": "raumfahrt",
+      "name": "Raumfahrt & Weltall",
+      "emoji": "🚀",
+      "rss": "https://www.bing.com/news/search?q=Raumfahrt%20OR%20Rakete%20OR%20ESA%20OR%20%22Raumstation%22%20-Sport%20-Fu%C3%9Fball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
+      "grund": "Spannende Technik: Raketenstarts, Raumsonden und neue Entdeckungen."
     },
     {
-      "id": "meyerwerft",
-      "name": "Meyer Werft Papenburg",
-      "emoji": "🚢",
-      "rss": "https://www.bing.com/news/search?q=%22Meyer%20Werft%22%20Papenburg%20-Sport%20-Fu%C3%9Fball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
-      "grund": "Technik aus der Region: neue Schiffe, Ausdockungen und Emsüberführungen."
+      "id": "erlebniswelten",
+      "name": "Erlebniswelten & Zoos",
+      "emoji": "🦁",
+      "rss": "https://www.bing.com/news/search?q=%22Klimahaus%20Bremerhaven%22%20OR%20%22Zoo%20Osnabr%C3%BCck%22%20OR%20%22Tierpark%20Nordhorn%22%20OR%20%22Erlebnis-Zoo%22%20OR%20Erlebniswelt%20-Sport%20-Fu%C3%9Fball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
+      "grund": "Neues aus Zoos und Erlebniswelten wie dem Klimahaus – gut für Ausflugsideen."
     },
     {
-      "id": "museumsdorf",
-      "name": "Museumsdörfer & Heimatmuseen",
-      "emoji": "🏚️",
-      "rss": "https://www.bing.com/news/search?q=%22Museumsdorf%20Cloppenburg%22%20OR%20Heimatmuseum%20Emsland%20OR%20%22Grafschaft%20Bentheim%22%20Museum%20-Sport%20-Fu%C3%9Fball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
-      "grund": "Für Petras Interesse an Alltagsgeschichte: Veranstaltungen und Neues aus Museumsdörfern in der Nähe."
+      "id": "histtechnik",
+      "name": "Historische Technik",
+      "emoji": "⚙️",
+      "rss": "https://www.bing.com/news/search?q=Dampfmaschine%20OR%20Dampflok%20OR%20Windm%C3%BChle%20OR%20Technikmuseum%20OR%20Museumsbahn%20-Sport%20-Fu%C3%9Fball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
+      "grund": "Dampfmaschinen, Museumsbahnen und alte Technik – Technik zum Anfassen in der Region."
     }
   ]
 }
