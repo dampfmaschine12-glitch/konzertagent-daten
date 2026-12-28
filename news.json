@@ -1,5 +1,5 @@
 {
-  "stand": "27.12.2026, 07:41 Uhr",
+  "stand": "28.12.2026, 07:41 Uhr",
   "themen": [
     {
       "id": "emsvechte",
@@ -62,10 +62,10 @@
       "wichtig": true,
       "titel": "Neu: Dick Braves Weihnachtstour 2027 bei dir in der Nähe",
       "text": "Dick Brave spielt 2027 Weihnachtskonzerte in Bielefeld (29.11.), Bremen (08.12.), Düsseldorf (10.12.) und Dortmund (12.12.).",
-      "zusammenfassung": "Aus deinem Konzertagent:\n• NEU: Atze Schröder Open Air – Do 17.06.2027 Osnabrück Domvorplatz, Sa 28.08.2027 Rheda-Wiedenbrück Flora-Westfalica-Park\n• NEU: Malle Open Air Papenburg, Sa 14.08.2027, 13:30 Uhr, Stadtpark – mit Mickie Krause und Vanessa Mai (nur ~76 km)\n• NEU: Vanessa Mai – Antenne SchlagerNACHT, Fr 16.07.2027, 19:30 Uhr, Seebühne Bremen\n• NEU TV: Vanessa Mai beim Silvester-Schlagerbooom, Do 31.12.2026, 20:15 Uhr, Das Erste\n• NEU: Dick Brave – „Comin' Home For Christmas“ 2027: Mo 29.11. Bielefeld Stadthalle, Mi 08.12. Bremen Metropol, Fr 10.12. Düsseldorf Mitsubishi Electric Halle, So 12.12. Dortmund Westfalenhalle\n• NEU EmslandArena Lingen: „Nights on Broadway“ – Bee-Gees-Tribute, Mi 27.10.2027, 20 Uhr (Tickets bei Eventim)\n• Herbert Grönemeyer Open Air – Do 15.06.2028, EmslandArena Lingen: Vorverkauf läuft\n• Heinz Rudolf Kunze – Sa 31.07.2027, Seebühne Bremen\n• NEU TV: Do 31.12.2026, 20:15 Uhr – Kerstin Ott beim Silvester-Schlagerbooom (Das Erste/Joyn), Duett mit Maite Kelly\n• TV-Termine Schlagerbooom: Silvester Do 31.12.2026 (Das Erste), Glückwunsch-Schlagerbooom Sa 17.04.2027, Schlagerbooom live aus Dortmund Sa 16.10.2027\n• TV: Fr 01.01.2027 ab 0:50 Uhr – Mickie Krause bei der ZDF-Mitternachtsparty (Silvester)",
+      "zusammenfassung": "Aus deinem Konzertagent:\n• NEU: Dick Brave – Zeltfestival Ruhr Bochum, Di 31.08.2027, 20 Uhr\n• NEU: Anna-Maria Zimmermann – „Herzschlag – Die Nacht der Schlagerstars“, Sa 20.11.2027, 19 Uhr, Capitol-Musiktheater Paderborn\n• NEU: Atze Schröder Open Air – Do 17.06.2027 Osnabrück Domvorplatz, Sa 28.08.2027 Rheda-Wiedenbrück Flora-Westfalica-Park\n• NEU: Malle Open Air Papenburg, Sa 14.08.2027, 13:30 Uhr, Stadtpark – mit Mickie Krause und Vanessa Mai (nur ~76 km)\n• NEU: Vanessa Mai – Antenne SchlagerNACHT, Fr 16.07.2027, 19:30 Uhr, Seebühne Bremen\n• NEU TV: Vanessa Mai beim Silvester-Schlagerbooom, Do 31.12.2026, 20:15 Uhr, Das Erste\n• NEU: Dick Brave – „Comin' Home For Christmas“ 2027: Mo 29.11. Bielefeld Stadthalle, Mi 08.12. Bremen Metropol, Fr 10.12. Düsseldorf Mitsubishi Electric Halle, So 12.12. Dortmund Westfalenhalle\n• NEU EmslandArena Lingen: „Nights on Broadway“ – Bee-Gees-Tribute, Mi 27.10.2027, 20 Uhr (Tickets bei Eventim)\n• Herbert Grönemeyer Open Air – Do 15.06.2028, EmslandArena Lingen: Vorverkauf läuft\n• Heinz Rudolf Kunze – Sa 31.07.2027, Seebühne Bremen\n• NEU TV: Do 31.12.2026, 20:15 Uhr – Kerstin Ott beim Silvester-Schlagerbooom (Das Erste/Joyn), Duett mit Maite Kelly\n• TV-Termine Schlagerbooom: Silvester Do 31.12.2026 (Das Erste), Glückwunsch-Schlagerbooom Sa 17.04.2027, Schlagerbooom live aus Dortmund Sa 16.10.2027\n• TV: Fr 01.01.2027 ab 0:50 Uhr – Mickie Krause bei der ZDF-Mitternachtsparty (Silvester)",
       "quelle": "Konzertagent",
       "link": "https://www.concertvisions.net/dick-brave-weihanchtstour-tour-2027/",
-      "datum": "27.12.2026"
+      "datum": "28.12.2026"
     },
     {
       "thema": "emsvechte",
@@ -155,25 +155,25 @@
   },
   "vorschlaege": [
     {
-      "id": "wetter",
-      "name": "Wetter & Unwetter Region",
-      "emoji": "🌦️",
-      "rss": "https://www.bing.com/news/search?q=Wetter%20Emsland%20OR%20%22Grafschaft%20Bentheim%22%20OR%20Unwetter%20Niedersachsen%20-Sport%20-Fu%C3%9Fball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
-      "grund": "Wichtig vor Fahrten zu Konzerten: Glätte, Sturm und Wetterwarnungen in der Region."
+      "id": "zoos",
+      "name": "Zoos & Tierparks",
+      "emoji": "🦁",
+      "rss": "https://www.bing.com/news/search?q=Zoo%20OR%20Tierpark%20Niedersachsen%20OR%20NRW%20Nachwuchs%20OR%20Neuheit%20-Sport%20-Fu%C3%9Fball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
+      "grund": "Ihr mögt beide Zoos: Tierbabys, neue Gehege und Aktionen in der Region."
     },
     {
-      "id": "bahnstreik",
-      "name": "Bahn & Verkehr",
-      "emoji": "🚆",
-      "rss": "https://www.bing.com/news/search?q=%22Deutsche%20Bahn%22%20Streik%20OR%20Baustelle%20OR%20St%C3%B6rung%20Niedersachsen%20OR%20NRW%20-Sport%20-Fu%C3%9Fball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
-      "grund": "Für deine Zugreisen: Streiks, Baustellen und Störungen rechtzeitig sehen."
+      "id": "freilicht",
+      "name": "Freilichtmuseen & Alltagsgeschichte",
+      "emoji": "🏡",
+      "rss": "https://www.bing.com/news/search?q=Freilichtmuseum%20OR%20Museumsdorf%20Niedersachsen%20OR%20NRW%202027%20-Sport%20-Fu%C3%9Fball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
+      "grund": "Für Petra: Wie Menschen früher lebten – Feste und Neuheiten in Museumsdörfern."
     },
     {
-      "id": "freizeitparks",
-      "name": "Freizeitparks & Ausflüge",
-      "emoji": "🎢",
-      "rss": "https://www.bing.com/news/search?q=Freizeitpark%20OR%20Erlebnispark%20Niedersachsen%20OR%20NRW%20Neuheit%202027%20-Sport%20-Fu%C3%9Fball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
-      "grund": "Neuheiten in Freizeit- und Erlebnisparks für Ausflugsideen 2027."
+      "id": "emobil",
+      "name": "E-Auto & Ladeparks",
+      "emoji": "🔌",
+      "rss": "https://www.bing.com/news/search?q=Ladepark%20OR%20Schnellladepark%20Niedersachsen%20OR%20NRW%20er%C3%B6ffnet%20-Sport%20-Fu%C3%9Fball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
+      "grund": "Für deine Fahrten mit dem E-Auto: neue große Ladeparks an der Strecke."
     }
   ]
 }
