@@ -1,179 +1,201 @@
 {
-  "stand": "30.12.2026, 07:41 Uhr",
-  "themen": [
-    {
-      "id": "emsvechte",
-      "titel": "Ems-Vechte & Region",
-      "emoji": "📻",
-      "farbe": "#29B6F6"
-    },
-    {
-      "id": "zukunft",
-      "titel": "Zukunftsforscher",
-      "emoji": "🔮",
-      "farbe": "#AA00FF"
-    },
-    {
-      "id": "eauto",
-      "titel": "E-Autos",
-      "emoji": "⚡",
-      "farbe": "#00BFA5"
-    },
-    {
-      "id": "bild",
-      "titel": "BILD-Schlagzeilen",
-      "emoji": "🗞️",
-      "farbe": "#E53935"
-    },
-    {
-      "id": "wirtschaft",
-      "titel": "Wirtschaft",
-      "emoji": "📈",
-      "farbe": "#2979FF"
-    },
-    {
-      "id": "lustig",
-      "titel": "Lustiges",
-      "emoji": "😂",
-      "farbe": "#FFB300"
-    },
-    {
-      "id": "gut",
-      "titel": "Gute Nachrichten",
-      "emoji": "🌱",
-      "farbe": "#43A047"
-    },
-    {
-      "id": "kuenstler",
-      "titel": "Deine Künstler",
-      "emoji": "🎤",
-      "farbe": "#E91E63"
-    },
-    {
-      "id": "capitol",
-      "titel": "Capitol Nordhorn",
-      "emoji": "🎭",
-      "farbe": "#FF5252"
-    }
-  ],
-  "artikel": [
-    {
-      "thema": "kuenstler",
-      "wichtig": true,
-      "titel": "Neu: Dick Braves Weihnachtstour 2027 bei dir in der Nähe",
-      "text": "Dick Brave spielt 2027 Weihnachtskonzerte in Bielefeld (29.11.), Bremen (08.12.), Düsseldorf (10.12.) und Dortmund (12.12.).",
-      "zusammenfassung": "Aus deinem Konzertagent:\n• NEU: Dick Brave – Zeltfestival Ruhr Bochum, Di 31.08.2027, 20 Uhr\n• NEU: Anna-Maria Zimmermann – „Herzschlag – Die Nacht der Schlagerstars“, Sa 20.11.2027, 19 Uhr, Capitol-Musiktheater Paderborn\n• NEU: Atze Schröder Open Air – Do 17.06.2027 Osnabrück Domvorplatz, Sa 28.08.2027 Rheda-Wiedenbrück Flora-Westfalica-Park\n• NEU: Malle Open Air Papenburg, Sa 14.08.2027, 13:30 Uhr, Stadtpark – mit Mickie Krause und Vanessa Mai (nur ~76 km)\n• NEU: Vanessa Mai – Antenne SchlagerNACHT, Fr 16.07.2027, 19:30 Uhr, Seebühne Bremen\n• NEU TV: Vanessa Mai beim Silvester-Schlagerbooom, Do 31.12.2026, 20:15 Uhr, Das Erste\n• NEU: Dick Brave – „Comin' Home For Christmas“ 2027: Mo 29.11. Bielefeld Stadthalle, Mi 08.12. Bremen Metropol, Fr 10.12. Düsseldorf Mitsubishi Electric Halle, So 12.12. Dortmund Westfalenhalle\n• NEU EmslandArena Lingen: „Nights on Broadway“ – Bee-Gees-Tribute, Mi 27.10.2027, 20 Uhr (Tickets bei Eventim)\n• Herbert Grönemeyer Open Air – Do 15.06.2028, EmslandArena Lingen: Vorverkauf läuft\n• Heinz Rudolf Kunze – Sa 31.07.2027, Seebühne Bremen\n• NEU TV: Do 31.12.2026, 20:15 Uhr – Kerstin Ott beim Silvester-Schlagerbooom (Das Erste/Joyn), Duett mit Maite Kelly\n• TV-Termine Schlagerbooom: Silvester Do 31.12.2026 (Das Erste), Glückwunsch-Schlagerbooom Sa 17.04.2027, Schlagerbooom live aus Dortmund Sa 16.10.2027\n• TV: Fr 01.01.2027 ab 0:50 Uhr – Mickie Krause bei der ZDF-Mitternachtsparty (Silvester)",
-      "quelle": "Konzertagent",
-      "link": "https://www.concertvisions.net/dick-brave-weihanchtstour-tour-2027/",
-      "datum": "30.12.2026"
-    },
-    {
-      "thema": "emsvechte",
-      "wichtig": true,
-      "titel": "Meyer Werft: Carnival Festivale ist ausgedockt",
-      "text": "Das neue Kreuzfahrtschiff liegt jetzt am Ausrüstungspier in Papenburg und ist von außen gut zu sehen.",
-      "zusammenfassung": "Aus deinem Konzertagent (Meyer-Werft-Check):\n• Die „Carnival Festivale“ wurde am Wochenende um den 12.12.2026 aus der Bauhalle gedockt.\n• Sie liegt jetzt am Ausrüstungspier im Werfthafen Papenburg – von außen zu sehen.\n• Termin der Emsüberführung: noch nicht angekündigt (Ablieferung Frühjahr 2027). Sobald er feststeht, steht er hier.",
-      "quelle": "Konzertagent",
-      "link": "",
-      "datum": "16.12.2026"
-    },
-    {
-      "thema": "capitol",
-      "wichtig": false,
-      "titel": "Capitol Nordhorn: Die nächsten Veranstaltungen",
-      "text": "Als Nächstes 2027 u. a. Kom(m)ödchen, Laith Al-Deen und TOKUNBO.",
-      "zusammenfassung": "Die nächsten Termine im Capitol Nordhorn:\n• Sa 23.01.2027 – Songs and Stories\n• Fr 19.02.2027 – Ray Collins' Hot-Club\n• Sa 20.02.2027 – Reinhold Beckmann Trio – „Komm nach Haus“\n• Sa 27.02.2027 – Kom(m)ödchen – „Don't Look Back“ (Kabarett)\n• Sa 13.03.2027 – Anne Haigis\n• Mo 15.03.2027 – Laith Al-Deen\n• Fr 09.04.2027 – Schlagerparty mit DJ Bonzay & Annemarie Eilfeld\n• So 18.04.2027 – TOKUNBO – „Lost & Found“\n• Do 22.04.2027 – Pe Werner\nUhrzeiten und Tickets bitte vor dem Kauf prüfen.",
-      "quelle": "regioactive.de",
-      "link": "https://www.regioactive.de/clubs-locations/21799/nordhorn",
-      "datum": "06.12.2026"
-    }
-  ],
-  "version": 2,
-  "feeds": [
-    {
-      "thema": "emsvechte",
-      "quelle": "Bing News",
-      "url": "https://www.bing.com/news/search?q=Lingen%20OR%20Nordhorn%20OR%20Emsland%20OR%20%22Grafschaft%20Bentheim%22%20-Sport%20-Fu%C3%9Fball%20-Bundesliga%20-Handball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
-      "max": 8
-    },
-    {
-      "thema": "zukunft",
-      "quelle": "Bing News",
-      "url": "https://www.bing.com/news/search?q=Zukunftsforscher%20OR%20Zukunftsforschung%20OR%20Trendforscher&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
-      "max": 6
-    },
-    {
-      "thema": "eauto",
-      "quelle": "electrive",
-      "url": "https://www.electrive.net/feed/",
-      "max": 5
-    },
-    {
-      "thema": "eauto",
-      "quelle": "Bing News",
-      "url": "https://www.bing.com/news/search?q=Elektroauto%20-Sport%20-Fu%C3%9Fball%20-Bundesliga%20-Handball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
-      "max": 6
-    },
-    {
-      "thema": "bild",
-      "quelle": "BILD",
-      "url": "https://www.bild.de/rss-feeds/rss-16725492,feed=alles.bild.html",
-      "max": 10
-    },
-    {
-      "thema": "bild",
-      "quelle": "BILD",
-      "url": "https://www.bing.com/news/search?q=site%3Abild.de%20-Sport%20-Fu%C3%9Fball%20-Bundesliga%20-Handball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
-      "max": 6
-    },
-    {
-      "thema": "wirtschaft",
-      "quelle": "Bing News",
-      "url": "https://www.bing.com/news/search?q=BioNTech%20OR%20%22CTS%20Eventim%22%20OR%20Fanuc%20OR%20Robotik%20OR%20%22Amazon%20Aktie%22&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
-      "max": 8
-    },
-    {
-      "thema": "lustig",
-      "quelle": "Bing News",
-      "url": "https://www.bing.com/news/search?q=kurios%20OR%20skurril%20-Sport%20-Fu%C3%9Fball%20-Bundesliga%20-Handball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
-      "max": 6
-    },
-    {
-      "thema": "gut",
-      "quelle": "Bing News",
-      "url": "https://www.bing.com/news/search?q=%22gute%20Nachricht%22%20OR%20Durchbruch%20Medizin%20OR%20Artenschutz%20Erfolg%20-Sport%20-Fu%C3%9Fball%20-Bundesliga%20-Handball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
-      "max": 6
-    }
-  ],
-  "angebot": {
-    "rubrik": "LEGO City – Angebot des Tages",
-    "titel": "LEGO City Adventskalender 2026 (60510)",
-    "preis": "19,99 €",
-    "statt": "20,99 €",
-    "link": "https://www.monsterdealz.de/hobby-freizeit/spielwaren/lego-city-adventskalender-2026-60510/1615837",
-    "hinweis": "Gefunden bei monsterdealz, Stand 01.12.2026 – Preis kann sich ändern"
+ "stand": "30.12.2026, 07:41 Uhr",
+ "themen": [
+  {
+   "id": "emsvechte",
+   "titel": "Ems-Vechte & Region",
+   "emoji": "📻",
+   "farbe": "#29B6F6"
   },
-  "vorschlaege": [
-    {
-      "id": "zoos",
-      "name": "Zoos & Tierparks",
-      "emoji": "🦁",
-      "rss": "https://www.bing.com/news/search?q=Zoo%20OR%20Tierpark%20Niedersachsen%20OR%20NRW%20Nachwuchs%20OR%20Neuheit%20-Sport%20-Fu%C3%9Fball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
-      "grund": "Ihr mögt beide Zoos: Tierbabys, neue Gehege und Aktionen in der Region."
-    },
-    {
-      "id": "freilicht",
-      "name": "Freilichtmuseen & Alltagsgeschichte",
-      "emoji": "🏡",
-      "rss": "https://www.bing.com/news/search?q=Freilichtmuseum%20OR%20Museumsdorf%20Niedersachsen%20OR%20NRW%202027%20-Sport%20-Fu%C3%9Fball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
-      "grund": "Für Petra: Wie Menschen früher lebten – Feste und Neuheiten in Museumsdörfern."
-    },
-    {
-      "id": "emobil",
-      "name": "E-Auto & Ladeparks",
-      "emoji": "🔌",
-      "rss": "https://www.bing.com/news/search?q=Ladepark%20OR%20Schnellladepark%20Niedersachsen%20OR%20NRW%20er%C3%B6ffnet%20-Sport%20-Fu%C3%9Fball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
-      "grund": "Für deine Fahrten mit dem E-Auto: neue große Ladeparks an der Strecke."
-    }
-  ]
+  {
+   "id": "zukunft",
+   "titel": "Zukunftsforscher",
+   "emoji": "🔮",
+   "farbe": "#AA00FF"
+  },
+  {
+   "id": "eauto",
+   "titel": "E-Autos",
+   "emoji": "⚡",
+   "farbe": "#00BFA5"
+  },
+  {
+   "id": "bild",
+   "titel": "BILD-Schlagzeilen",
+   "emoji": "🗞️",
+   "farbe": "#E53935"
+  },
+  {
+   "id": "wirtschaft",
+   "titel": "Wirtschaft",
+   "emoji": "📈",
+   "farbe": "#2979FF"
+  },
+  {
+   "id": "lustig",
+   "titel": "Lustiges",
+   "emoji": "😂",
+   "farbe": "#FFB300"
+  },
+  {
+   "id": "gut",
+   "titel": "Gute Nachrichten",
+   "emoji": "🌱",
+   "farbe": "#43A047"
+  },
+  {
+   "id": "kuenstler",
+   "titel": "Deine Künstler",
+   "emoji": "🎤",
+   "farbe": "#E91E63"
+  },
+  {
+   "id": "capitol",
+   "titel": "Capitol Nordhorn",
+   "emoji": "🎭",
+   "farbe": "#FF5252"
+  },
+  {
+   "id": "solar",
+   "titel": "Solar & Energie",
+   "emoji": "☀️",
+   "farbe": "#FFA000"
+  },
+  {
+   "id": "hobby",
+   "titel": "LEGO & Modellbau",
+   "emoji": "🧱",
+   "farbe": "#FDD835"
+  }
+ ],
+ "artikel": [
+  {
+   "thema": "kuenstler",
+   "wichtig": true,
+   "titel": "Neu: Dick Braves Weihnachtstour 2027 bei dir in der Nähe",
+   "text": "Dick Brave spielt 2027 Weihnachtskonzerte in Bielefeld (29.11.), Bremen (08.12.), Düsseldorf (10.12.) und Dortmund (12.12.).",
+   "zusammenfassung": "Aus deinem Konzertagent:\n• NEU: Dick Brave – Zeltfestival Ruhr Bochum, Di 31.08.2027, 20 Uhr\n• NEU: Anna-Maria Zimmermann – „Herzschlag – Die Nacht der Schlagerstars“, Sa 20.11.2027, 19 Uhr, Capitol-Musiktheater Paderborn\n• NEU: Atze Schröder Open Air – Do 17.06.2027 Osnabrück Domvorplatz, Sa 28.08.2027 Rheda-Wiedenbrück Flora-Westfalica-Park\n• NEU: Malle Open Air Papenburg, Sa 14.08.2027, 13:30 Uhr, Stadtpark – mit Mickie Krause und Vanessa Mai (nur ~76 km)\n• NEU: Vanessa Mai – Antenne SchlagerNACHT, Fr 16.07.2027, 19:30 Uhr, Seebühne Bremen\n• NEU TV: Vanessa Mai beim Silvester-Schlagerbooom, Do 31.12.2026, 20:15 Uhr, Das Erste\n• NEU: Dick Brave – „Comin' Home For Christmas“ 2027: Mo 29.11. Bielefeld Stadthalle, Mi 08.12. Bremen Metropol, Fr 10.12. Düsseldorf Mitsubishi Electric Halle, So 12.12. Dortmund Westfalenhalle\n• NEU EmslandArena Lingen: „Nights on Broadway“ – Bee-Gees-Tribute, Mi 27.10.2027, 20 Uhr (Tickets bei Eventim)\n• Herbert Grönemeyer Open Air – Do 15.06.2028, EmslandArena Lingen: Vorverkauf läuft\n• Heinz Rudolf Kunze – Sa 31.07.2027, Seebühne Bremen\n• NEU TV: Do 31.12.2026, 20:15 Uhr – Kerstin Ott beim Silvester-Schlagerbooom (Das Erste/Joyn), Duett mit Maite Kelly\n• TV-Termine Schlagerbooom: Silvester Do 31.12.2026 (Das Erste), Glückwunsch-Schlagerbooom Sa 17.04.2027, Schlagerbooom live aus Dortmund Sa 16.10.2027\n• TV: Fr 01.01.2027 ab 0:50 Uhr – Mickie Krause bei der ZDF-Mitternachtsparty (Silvester)",
+   "quelle": "Konzertagent",
+   "link": "https://www.concertvisions.net/dick-brave-weihanchtstour-tour-2027/",
+   "datum": "30.12.2026"
+  },
+  {
+   "thema": "emsvechte",
+   "wichtig": true,
+   "titel": "Meyer Werft: Carnival Festivale ist ausgedockt",
+   "text": "Das neue Kreuzfahrtschiff liegt jetzt am Ausrüstungspier in Papenburg und ist von außen gut zu sehen.",
+   "zusammenfassung": "Aus deinem Konzertagent (Meyer-Werft-Check):\n• Die „Carnival Festivale“ wurde am Wochenende um den 12.12.2026 aus der Bauhalle gedockt.\n• Sie liegt jetzt am Ausrüstungspier im Werfthafen Papenburg – von außen zu sehen.\n• Termin der Emsüberführung: noch nicht angekündigt (Ablieferung Frühjahr 2027). Sobald er feststeht, steht er hier.",
+   "quelle": "Konzertagent",
+   "link": "",
+   "datum": "16.12.2026"
+  },
+  {
+   "thema": "capitol",
+   "wichtig": false,
+   "titel": "Capitol Nordhorn: Die nächsten Veranstaltungen",
+   "text": "Als Nächstes 2027 u. a. Kom(m)ödchen, Laith Al-Deen und TOKUNBO.",
+   "zusammenfassung": "Die nächsten Termine im Capitol Nordhorn:\n• Sa 23.01.2027 – Songs and Stories\n• Fr 19.02.2027 – Ray Collins' Hot-Club\n• Sa 20.02.2027 – Reinhold Beckmann Trio – „Komm nach Haus“\n• Sa 27.02.2027 – Kom(m)ödchen – „Don't Look Back“ (Kabarett)\n• Sa 13.03.2027 – Anne Haigis\n• Mo 15.03.2027 – Laith Al-Deen\n• Fr 09.04.2027 – Schlagerparty mit DJ Bonzay & Annemarie Eilfeld\n• So 18.04.2027 – TOKUNBO – „Lost & Found“\n• Do 22.04.2027 – Pe Werner\nUhrzeiten und Tickets bitte vor dem Kauf prüfen.",
+   "quelle": "regioactive.de",
+   "link": "https://www.regioactive.de/clubs-locations/21799/nordhorn",
+   "datum": "06.12.2026"
+  }
+ ],
+ "version": 2,
+ "feeds": [
+  {
+   "thema": "emsvechte",
+   "quelle": "Bing News",
+   "url": "https://www.bing.com/news/search?q=Lingen%20OR%20Nordhorn%20OR%20Emsland%20OR%20%22Grafschaft%20Bentheim%22%20OR%20%22Bad%20Bentheim%22%20OR%20Papenburg%20OR%20%22Meyer%20Werft%22%20-Sport%20-Fu%C3%9Fball%20-Bundesliga%20-Handball%20-Zoo%20-Tierpark%20-Gewinnspiel%20-Horoskop&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
+   "max": 8
+  },
+  {
+   "thema": "zukunft",
+   "quelle": "Bing News",
+   "url": "https://www.bing.com/news/search?q=Zukunftsforscher%20OR%20Zukunftsforschung%20OR%20Trendforscher%20-Sport%20-Fu%C3%9Fball%20-Bundesliga%20-Handball%20-Zoo%20-Tierpark%20-Gewinnspiel%20-Horoskop&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
+   "max": 6
+  },
+  {
+   "thema": "eauto",
+   "quelle": "electrive",
+   "url": "https://www.electrive.net/feed/",
+   "max": 5
+  },
+  {
+   "thema": "eauto",
+   "quelle": "Bing News",
+   "url": "https://www.bing.com/news/search?q=Elektroauto%20OR%20%22Hyundai%20Kona%22%20OR%20Lades%C3%A4ule%20OR%20Ladepark%20OR%20THG-Quote%20-BYD%20-Xpeng%20-NIO%20-Sport%20-Fu%C3%9Fball%20-Bundesliga%20-Handball%20-Zoo%20-Tierpark%20-Gewinnspiel%20-Horoskop&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
+   "max": 6
+  },
+  {
+   "thema": "bild",
+   "quelle": "BILD",
+   "url": "https://www.bild.de/rss-feeds/rss-16725492,feed=alles.bild.html",
+   "max": 3
+  },
+  {
+   "thema": "wirtschaft",
+   "quelle": "Bing News",
+   "url": "https://www.bing.com/news/search?q=BioNTech%20OR%20%22CTS%20Eventim%22%20OR%20Fanuc%20OR%20Robotik%20OR%20%22Amazon%20Aktie%22&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
+   "max": 8
+  },
+  {
+   "thema": "lustig",
+   "quelle": "Bing News",
+   "url": "https://www.bing.com/news/search?q=kurios%20OR%20skurril%20-Sport%20-Fu%C3%9Fball%20-Bundesliga%20-Handball%20-Zoo%20-Tierpark%20-Gewinnspiel%20-Horoskop%20-Promi%20-Dschungelcamp&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
+   "max": 2
+  },
+  {
+   "thema": "gut",
+   "quelle": "Bing News",
+   "url": "https://www.bing.com/news/search?q=%22gute%20Nachricht%22%20OR%20Durchbruch%20Medizin%20OR%20Artenschutz%20Erfolg%20-Sport%20-Fu%C3%9Fball%20-Bundesliga%20-Handball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
+   "max": 6
+  },
+  {
+   "thema": "kuenstler",
+   "quelle": "Bing News",
+   "url": "https://www.bing.com/news/search?q=%22Andrea%20Berg%22%20OR%20%22Vanessa%20Mai%22%20OR%20%22Kerstin%20Ott%22%20OR%20%22Anna-Maria%20Zimmermann%22%20OR%20%22Maite%20Kelly%22%20OR%20Schlagerbooom%20-Sport%20-Fu%C3%9Fball%20-Bundesliga%20-Handball%20-Zoo%20-Tierpark%20-Gewinnspiel%20-Horoskop&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
+   "max": 8
+  },
+  {
+   "thema": "kuenstler",
+   "quelle": "Bing News",
+   "url": "https://www.bing.com/news/search?q=%22Dick%20Brave%22%20OR%20%22Christin%20Stark%22%20OR%20%22Amy%20Macdonald%22%20OR%20Nena%20OR%20%22Andreas%20Gabalier%22%20OR%20%22Mickie%20Krause%22%20OR%20%22Ross%20Antony%22%20OR%20%22J%C3%BCrgen%20von%20der%20Lippe%22%20-Sport%20-Fu%C3%9Fball%20-Bundesliga%20-Handball%20-Zoo%20-Tierpark%20-Gewinnspiel%20-Horoskop&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
+   "max": 6
+  },
+  {
+   "thema": "wirtschaft",
+   "quelle": "Bing News",
+   "url": "https://www.bing.com/news/search?q=ETF%20OR%20Sparkasse%20OR%20Rente%20OR%20Altersvorsorgedepot%20OR%20Dividende%20-Sport%20-Fu%C3%9Fball%20-Bundesliga%20-Handball%20-Zoo%20-Tierpark%20-Gewinnspiel%20-Horoskop&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
+   "max": 5
+  },
+  {
+   "thema": "solar",
+   "quelle": "Bing News",
+   "url": "https://www.bing.com/news/search?q=Photovoltaik%20OR%20Sungrow%20OR%20Balkonkraftwerk%20OR%20Einspeiseverg%C3%BCtung%20OR%20Batteriespeicher%20-Sport%20-Fu%C3%9Fball%20-Bundesliga%20-Handball%20-Zoo%20-Tierpark%20-Gewinnspiel%20-Horoskop&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
+   "max": 5
+  },
+  {
+   "thema": "hobby",
+   "quelle": "Bing News",
+   "url": "https://www.bing.com/news/search?q=LEGO%20OR%20Modellbau%20OR%20Discgolf%20OR%20%223D-Druck%22%20-Sport%20-Fu%C3%9Fball%20-Bundesliga%20-Handball%20-Zoo%20-Tierpark%20-Gewinnspiel%20-Horoskop&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
+   "max": 5
+  }
+ ],
+ "angebot": {
+  "rubrik": "LEGO City – Angebot des Tages",
+  "titel": "LEGO City Adventskalender 2026 (60510)",
+  "preis": "19,99 €",
+  "statt": "20,99 €",
+  "link": "https://www.monsterdealz.de/hobby-freizeit/spielwaren/lego-city-adventskalender-2026-60510/1615837",
+  "hinweis": "Gefunden bei monsterdealz, Stand 01.12.2026 – Preis kann sich ändern"
+ },
+ "vorschlaege": [
+  {
+   "id": "emobil",
+   "name": "E-Auto & Ladeparks",
+   "emoji": "🔌",
+   "rss": "https://www.bing.com/news/search?q=Ladepark%20OR%20Schnellladepark%20Niedersachsen%20OR%20NRW%20er%C3%B6ffnet%20-Sport%20-Fu%C3%9Fball&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
+   "grund": "Für deine Fahrten mit dem E-Auto: neue große Ladeparks an der Strecke."
+  }
+ ]
 }
