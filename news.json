@@ -20,12 +20,6 @@
    "farbe": "#00BFA5"
   },
   {
-   "id": "bild",
-   "titel": "BILD-Schlagzeilen",
-   "emoji": "🗞️",
-   "farbe": "#E53935"
-  },
-  {
    "id": "wirtschaft",
    "titel": "Wirtschaft",
    "emoji": "📈",
@@ -125,12 +119,6 @@
    "quelle": "Bing News",
    "url": "https://www.bing.com/news/search?q=Elektroauto%20OR%20%22Hyundai%20Kona%22%20OR%20Lades%C3%A4ule%20OR%20Ladepark%20OR%20THG-Quote%20-BYD%20-Xpeng%20-NIO%20-Sport%20-Fu%C3%9Fball%20-Bundesliga%20-Handball%20-Zoo%20-Tierpark%20-Gewinnspiel%20-Horoskop&format=rss&setlang=de-DE&mkt=de-DE&cc=DE",
    "max": 6
-  },
-  {
-   "thema": "bild",
-   "quelle": "BILD",
-   "url": "https://www.bild.de/rss-feeds/rss-16725492,feed=alles.bild.html",
-   "max": 3
   },
   {
    "thema": "wirtschaft",
